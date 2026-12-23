@@ -1,0 +1,61 @@
+{
+  "repository": "https://github.com/veedstudio/open-edit",
+  "revision": "7f212e0484a01d976fb3e68d4adc9f6373c19346",
+  "excluded": [
+    "render",
+    "veed",
+    "providers",
+    "generation",
+    "install-hooks"
+  ],
+  "files": [
+    {
+      "path": "args.ts",
+      "sha256": "e274123adffe5c79931db4eff67415b3703c2bd328e546dd8e0eb19abc7c7d5a"
+    },
+    {
+      "path": "commands/apply-edl.ts",
+      "sha256": "b6965ed5d0976a91599a59ce3f488a3801b6bdbe38dc22f69591f16af8670557"
+    },
+    {
+      "path": "commands/mix-audio.ts",
+      "sha256": "97f80347e18f485b4fb048cf8b7eadcf5da95ef27a5c6718c2007dfe76bba54c"
+    },
+    {
+      "path": "commands/retime-transcript.ts",
+      "sha256": "870c68344b4bf5156cc730fb670d7dd4c8847ec061695254f550da47ab1a3141"
+    },
+    {
+      "path": "config.ts",
+      "sha256": "d14dc2b4969f14443f16e8f851548efb960284d8cc4973990a201a3882205463"
+    },
+    {
+      "path": "edl.ts",
+      "sha256": "1af6f7265eb3752da143a0b4454d60313269ea4d55d3eea35a02d34600408a7a"
+    },
+    {
+      "path": "json-file.ts",
+      "sha256": "213d8b9b0beb8d39ee8e30012d54ea4ced1b03994441a5d6815b54614a00966f"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "cb12895952e6e689d90770e571f290acf517528c912511d8cf0c0d7ddd37cab2"
+    },
+    {
+      "path": "NOTICE",
+      "sha256": "ba78ac3fc2f2dc9d342016fc8efb7d46a9688c1c338c48c8628e3dfc95026c99"
+    },
+    {
+      "path": "probe.ts",
+      "sha256": "f3c0ffeeaf887d79146498b146c3666c7c09743082b51378f15cea936b8899cf"
+    },
+    {
+      "path": "README.md",
+      "sha256": "1c181c0840df81cbcdfbbe7e17c906df4c5ca98281ac71a24c948b05b1be69f2"
+    },
+    {
+      "path": "transcript/transcript-types.ts",
+      "sha256": "d39e19b40fd1a58ef6a94250df07f89560001e27ca511dfafe97ca82ecab8174"
+    }
+  ]
+}

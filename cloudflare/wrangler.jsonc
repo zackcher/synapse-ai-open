@@ -1,0 +1,53 @@
+// Configuration template. See DEPLOY.md before using Wrangler.
+{
+  "$schema": "../node_modules/wrangler/config-schema.json",
+  "name": "synapse-ai-open",
+  "main": "worker.ts",
+  "compatibility_date": "2026-10-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "assets": {
+    "directory": "../dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": true
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "synapse-open-db",
+      "database_id": "00000000-0000-0000-0000-000000000000",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "MEDIA",
+      "bucket_name": "synapse-open-media"
+    }
+  ],
+  "triggers": {
+    "crons": [
+      "* * * * *"
+    ]
+  },
+  "vars": {
+    "SYNAPSE_ENABLE_GENERATION": "false",
+    "SYNAPSE_PHASE1_ENABLED": "false",
+    "USE_MOCK_ETAPE_2": "true",
+    "SYNAPSE_KLING_AVATAR_ENABLED": "false",
+    "ELEVENLABS_MODEL": "eleven_v4",
+    "KLING_BASE_URL": "https://api-singapore.klingai.com",
+    "KLING_VIDEO_RESOLUTION": "720p",
+    "SYNAPSE_ACTIVE_PHASE": "image-mvp",
+    "THINKER_MODEL": "gpt-6.1-sol",
+    "IMAGE_MODEL": "gpt-image-2.5-sunburst",
+    "SYNAPSE_IMAGE_MODELS": "gpt-image-1.5",
+    "SYNAPSE_IMAGE_RESPONSE_MODEL": "gpt-4.1",
+    "SYNAPSE_SCRIPT_MODEL": "gpt-4.1-mini",
+    "SYNAPSE_TEXT_BASE_URL": "https://api.openai.com/v1",
+    "SYNAPSE_IMAGE_BASE_URL": "https://api.openai.com/v1",
+    "SYNAPSE_KLING_BASE_URL": "https://api-singapore.klingai.com/v1",
+    "SYNAPSE_KLING_MODEL": "kling-4.0"
+  }
+}

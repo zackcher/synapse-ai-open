@@ -1,0 +1,50 @@
+{
+  "name": "synapse-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Synapse AI Image Studio and UGC Video Studio",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "sample": "node scripts/render-sample.mjs",
+    "build": "tsc --noEmit && tsc -p cloudflare/tsconfig.json && vite build && node scripts/build-worker.mjs",
+    "start": "vite preview",
+    "test": "vitest run",
+    "test:web": "playwright test",
+    "check:cloudflare": "tsc -p cloudflare/tsconfig.json",
+    "build:local-renderer": "node scripts/build-server.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "ffmpeg-static": "^5.3.0",
+    "ffprobe-static": "^3.1.0",
+    "jose": "^6.2.12",
+    "lucide-react": "^0.468.0",
+    "papaparse": "^5.5.3",
+    "pdf-parse": "^2.4.5",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1",
+    "sql.js": "^1.13.0",
+    "zod": "^4.1.12"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20260921.1",
+    "@playwright/test": "^1.58.0",
+    "@types/node": "^24.0.0",
+    "@types/papaparse": "^5.3.16",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@types/sql.js": "^1.4.9",
+    "@vitejs/plugin-react": "^5.1.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.0",
+    "vitest": "^4.0.0"
+  },
+  "packageManager": "pnpm@10.11.0"
+}

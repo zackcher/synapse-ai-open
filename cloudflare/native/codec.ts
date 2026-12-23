@@ -1,0 +1,2 @@
+export function base64Bytes(value:string){const native=(Uint8Array as unknown as {fromBase64?:(v:string)=>Uint8Array}).fromBase64;if(native)return native.call(Uint8Array,value);const s=atob(value),bytes=new Uint8Array(s.length);for(let i=0;i<s.length;i++)bytes[i]=s.charCodeAt(i);return bytes}
+export function bytesBase64(value:Uint8Array){const native=(value as unknown as {toBase64?:()=>string}).toBase64;if(native)return native.call(value);let s='';for(let i=0;i<value.length;i+=16384)s+=String.fromCharCode(...value.subarray(i,i+16384));return btoa(s)}

@@ -1,0 +1,28 @@
+/* Secondary copy still needs to remain readable at a normal Windows scale. */
+.small,.muted,small,.eyebrow,.save-state,.composer-note,.breadcrumbs,.breadcrumbs button,
+.sidebar-section,.local-label,.project-card p,.project-card footer,.profile small,
+.setup-callout p,.home-heading p,.home-composer select,.section-heading p,
+.settings-section>p,.settings-section>.small,.test-result,.model-head,.key-field .small,
+.provenance,.image-options label,.filename-field,.version-list small,.restore-button,
+.context-panel summary,.context-panel .small,.workspace-empty p,.sources small,
+.result-summary p,.large-empty p,.library-card small,.code-label,.task-link,
+.empty-inline p,.home-composer>textarea::placeholder,.composer>textarea::placeholder{
+  color:#667085;
+}
+.small,small,.project-card p,.task-link,.context-panel .small,.context-panel label,
+.context-panel summary,.context-panel textarea,.version-list>div>button:first-child,
+.version-list small,.restore-button,.provenance summary,.file-chip button,.tool-pills button,
+.workspace-tabs .tool-pills button,.image-options select,.image-options label,
+.composer-note,.save-state,.output-toolbar .small,.breadcrumbs,.breadcrumbs button,
+.composer-bottom .small,.setup-inline,.setup-inline .text-button,.mode-picker small,
+.home-composer .small,.project-card footer,.local-label,.sidebar-section,.nav-count,
+.model-head,.connected,.settings-section .small,.decision-editor .small,
+.decision-editor label,.stats .small,th,.sources small,.sources h3,.code-label{font-size:11px}
+.markdown{font-size:14px}.document{line-height:1.8}.project-card h3,.library-card strong{font-size:14px}
+.image-options .check-label,.context-panel .text-button,.context-panel .badge{font-size:11px}
+.setup-inline{color:#806626}.setup-callout strong{font-size:13px}.home-heading .eyebrow{color:#756b93}
+.model-badge{color:#675a88;font-size:11px}.image-canvas figcaption{color:#61677a}
+.text-button,.tool-pills button.selected{color:#5849ca}.badge{color:#6153a2}
+.home{padding-top:40px}.home-heading{margin-bottom:24px}
+@media(max-width:1100px){.header-main>.save-state{display:none}.workspace-tabs{gap:6px}.workspace-tabs .tool-pills button{font-size:10px}.composer-bottom .small{display:none}.mode-picker small{white-space:normal}.home{padding:30px}.model-badge{max-width:140px}.image-options select{font-size:10px}}
+@media(max-height:780px){.home-composer>textarea{height:85px}.home .setup-callout{padding-top:14px;padding-bottom:10px}.home .section-title{margin-top:18px}}

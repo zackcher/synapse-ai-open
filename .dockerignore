@@ -1,0 +1,9 @@
+node_modules
+.web-data
+.git
+dist
+artifacts
+test-results
+.env*
+cloudflare/.dev.vars
+samples/output

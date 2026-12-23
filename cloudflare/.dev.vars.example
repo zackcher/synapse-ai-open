@@ -1,0 +1,20 @@
+# Placeholders only. Copy to untracked cloudflare/.dev.vars for local Wrangler development.
+# Keep the real key in a Cloudflare secret in production. Never use VITE_ for credentials.
+OPENAI_API_KEY=
+THINKER_MODEL=gpt-6.1-sol
+IMAGE_MODEL=gpt-image-2.5-sunburst
+SYNAPSE_PHASE1_ENABLED=false
+SYNAPSE_ACTIVE_PHASE=image-mvp
+SYNAPSE_ENABLE_GENERATION=false
+ACCESS_TEAM_DOMAIN=
+ACCESS_AUD=
+SYNAPSE_PUBLIC_ORIGIN=
+
+# Phase 2A: placeholders only; mock mode makes zero provider calls.
+USE_MOCK_ETAPE_2=true
+ELEVENLABS_API_KEY=
+ELEVENLABS_MODEL=eleven_v4
+ELEVENLABS_DEFAULT_VOICE_ID=
+KLING_API_KEY=
+KLING_BASE_URL=https://api-singapore.klingai.com
+KLING_VIDEO_RESOLUTION=720p

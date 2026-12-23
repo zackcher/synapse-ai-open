@@ -1,0 +1,26 @@
+
+/* Application structure. Customer video art direction lives in the creative brief. */
+.studio-shell{flex-direction:column}
+.studio-nav{display:flex;flex-shrink:0;align-items:center}
+.studio-brand{padding:0;border:0;background:transparent!important;font-weight:700;gap:9px}
+.studio-nav nav{display:flex;flex-direction:row;align-self:stretch}
+.studio-nav nav button{width:auto;position:relative}
+.studio-nav nav button.active:after{content:'';position:absolute;bottom:0}
+.studio-settings{margin-left:auto;background:transparent;border:0}
+.studio-avatar{display:grid;place-items:center;flex-shrink:0;border-radius:50%;font-weight:500}
+.video-editor{display:flex;flex-direction:column;flex:1;min-height:0;min-width:0}
+.studio-shell .page h1{font-family:'Space Grotesk',Arial,sans-serif;font-size:30px;font-weight:500;letter-spacing:-.5px}
+.studio-shell .page h2{font-family:'Space Grotesk',Arial,sans-serif;font-size:20px;font-weight:500}
+.studio-shell .page p,.studio-shell .page label,.studio-shell .task-list strong,.studio-shell .project-card h3,.studio-shell .library-card strong{font-size:14px}
+.studio-shell .page .small,.studio-shell .page small,.studio-shell .project-card footer{font-size:13px;color:#61665F}
+.studio-shell .page .eyebrow{font-size:14px;letter-spacing:0;text-transform:none;color:#61665F}
+.studio-shell .page-title p{color:#61665F;font-size:16px}
+.studio-shell .project-card,.studio-shell .task-list,.studio-shell .library-card,.studio-shell .settings-section{background:#fff;border-color:#E2E4DF;border-radius:8px;box-shadow:none}
+.studio-shell .project-card:hover{border-color:#C9CEC4;box-shadow:none}
+.studio-shell .project-card .project-mark,.studio-shell .settings-section .number{background:#F0F2EB;color:#4D5747}
+.studio-shell .topbar{border-color:#E2E4DF;background:#fff}
+.studio-shell .large-empty p{font-size:14px;color:#61665F}
+.studio-shell .settings-section input,.studio-shell .settings-section select{font-size:14px;min-height:38px}
+.studio-shell .security-note{background:#F0F3ED;color:#52624B;border-color:#DEE5D7;border-radius:8px}
+.studio-shell .security-note strong,.studio-shell .security-note p{font-size:14px}
+.studio-shell .section-heading p{font-size:14px}
